@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.codex
+.codex/
+
+dummy_images/
+real_images/
+notebooks/data/
+
+image_embeddings/extractor_dino.py
