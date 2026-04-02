@@ -4,7 +4,7 @@ import random
 from PIL import Image, ImageDraw
 
 
-REPO_ROOT = Path(__file__).resolve().parent
+REPO_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_ROOT = REPO_ROOT / "dummy_images"
 IMAGE_SIZE = 224
 IMAGES_PER_CLASS = 20
