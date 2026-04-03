@@ -1,0 +1,12 @@
+# Generated from environment.yml (torch2.5)
+# Python 3.12.8
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch==2.5.0
+torchvision==0.20.0
+torchaudio==2.5.0
+peft==0.15.0
+timm==1.0.24
+huggingface-hub==0.28.1
+transformers==4.50.1
+huggingface-hub==0.28.1
